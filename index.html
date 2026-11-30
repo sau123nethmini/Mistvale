@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mistvale Bubble Tea | Sip with Misty</title>
+  <meta name="description" content="Mistvale Bubble Tea — milk teas, fruit teas and chewy boba with our cloud friend Misty. Concept website by Clover Studio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="brand/mistvale-profile-picture.png">
+</head>
+<body>
+
+  <!-- ============ SVG SYMBOLS ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="misty" viewBox="0 0 230 200">
+        <path d="M112 34 C109 22 111 12 116 4" fill="none" stroke="#5A3A47" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="101" cy="14" rx="12" ry="7" transform="rotate(-28 101 14)" fill="#A8DDB0" stroke="#5A3A47" stroke-width="3.5"/>
+        <ellipse cx="127" cy="9" rx="12" ry="7" transform="rotate(22 127 9)" fill="#A8DDB0" stroke="#5A3A47" stroke-width="3.5"/>
+        <ellipse cx="82" cy="170" rx="14" ry="9" fill="#FFFFFF" stroke="#5A3A47" stroke-width="4"/>
+        <ellipse cx="138" cy="170" rx="14" ry="9" fill="#FFFFFF" stroke="#5A3A47" stroke-width="4"/>
+        <g fill="#5A3A47"><circle cx="68" cy="96" r="45"/><circle cx="112" cy="74" r="53"/><circle cx="156" cy="100" r="43"/><rect x="18" y="92" width="186" height="80" rx="40"/></g>
+        <g fill="#FFFFFF"><circle cx="68" cy="96" r="40"/><circle cx="112" cy="74" r="48"/><circle cx="156" cy="100" r="38"/><rect x="23" y="97" width="176" height="70" rx="35"/></g>
+        <circle cx="92" cy="112" r="7" fill="#5A3A47"/><circle cx="132" cy="112" r="7" fill="#5A3A47"/>
+        <circle cx="94.5" cy="109" r="2.5" fill="#FFFFFF"/><circle cx="134.5" cy="109" r="2.5" fill="#FFFFFF"/>
+        <path d="M104 124 q8 9 16 0" fill="none" stroke="#5A3A47" stroke-width="4" stroke-linecap="round"/>
+        <ellipse cx="76" cy="126" rx="10" ry="6" fill="#F7A8C2"/><ellipse cx="148" cy="126" rx="10" ry="6" fill="#F7A8C2"/>
+        <rect x="196" y="98" width="7" height="40" rx="3.5" transform="rotate(14 199 118)" fill="#F7A8C2" stroke="#5A3A47" stroke-width="3"/>
+        <path d="M172 128 h46 l-6 56 a8 8 0 0 1 -8 7 h-18 a8 8 0 0 1 -8 -7z" fill="#FFFFFF" stroke="#5A3A47" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M175 142 h40 l-4.6 42 a6 6 0 0 1 -6 5 h-18.8 a6 6 0 0 1 -6 -5z" fill="#BFE6C4"/>
+        <g fill="#5A3A47"><circle cx="187" cy="182" r="4"/><circle cx="196" cy="184" r="4"/><circle cx="205" cy="181" r="4"/><circle cx="191" cy="174" r="4"/><circle cx="201" cy="174" r="4"/></g>
+        <rect x="169" y="123" width="52" height="8" rx="4" fill="#F7A8C2" stroke="#5A3A47" stroke-width="3.5"/>
+        <ellipse cx="176" cy="150" rx="11" ry="8" transform="rotate(-20 176 150)" fill="#FFFFFF" stroke="#5A3A47" stroke-width="4"/>
+      </symbol>
+
+      <!-- Line-art Misty (for drawings like the reference's whale sketches) -->
+      <symbol id="misty-line" viewBox="0 0 230 200">
+        <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M112 34 C109 22 111 12 116 4"/>
+          <ellipse cx="101" cy="14" rx="12" ry="7" transform="rotate(-28 101 14)"/>
+          <ellipse cx="127" cy="9" rx="12" ry="7" transform="rotate(22 127 9)"/>
+          <path d="M58 167 C30 167 20 140 26 122 C14 104 26 70 58 66 C70 34 150 22 162 62 C196 66 208 110 192 130 C202 152 186 168 162 167 Z"/>
+          <path d="M104 124 q8 9 16 0"/>
+          <path d="M70 172 q12 10 24 0 M126 172 q12 10 24 0"/>
+        </g>
+        <circle cx="92" cy="112" r="6" fill="currentColor"/><circle cx="132" cy="112" r="6" fill="currentColor"/>
+      </symbol>
+
+      <!-- Tall clear cup with brand label; colours from CSS vars -->
+      <symbol id="tallcup" viewBox="0 0 140 260">
+        <path d="M14 34 h112 l-14 214 a10 10 0 0 1 -10 9 H38 a10 10 0 0 1 -10 -9z" style="fill:#FFFFFF;fill-opacity:.75;stroke:#5A3A47;stroke-width:3"/>
+        <path d="M17 60 h106 l-12.3 188 a10 10 0 0 1 -10 9 H39.3 a10 10 0 0 1 -10 -9z" style="fill:var(--tea,#EBCDB0)"/>
+        <path d="M15 36 h110 l-1.6 26 H16.6z" style="fill:var(--foam,#FFF7EC)"/>
+        <g style="fill:var(--pearl,#4A2C22)">
+          <circle cx="40" cy="240" r="8"/><circle cx="58" cy="244" r="8"/><circle cx="76" cy="243" r="8"/><circle cx="94" cy="240" r="8"/>
+          <circle cx="48" cy="226" r="8"/><circle cx="66" cy="228" r="8"/><circle cx="84" cy="226" r="8"/><circle cx="102" cy="224" r="7"/>
+        </g>
+        <rect x="44" y="104" width="52" height="64" rx="10" fill="#FFFFFF" opacity=".9"/>
+        <text x="70" y="130" text-anchor="middle" font-family="Fredoka, Poppins, sans-serif" font-weight="700" font-size="13" fill="#D9668F">Mistvale</text>
+        <text x="70" y="146" text-anchor="middle" font-family="Nunito, Poppins, sans-serif" font-weight="800" font-size="6.5" letter-spacing="1.5" fill="#4E9460">BUBBLE TEA</text>
+        <circle cx="62" cy="157" r="2" fill="#5A3A47"/><circle cx="78" cy="157" r="2" fill="#5A3A47"/>
+        <path d="M66 160 q4 4 8 0" fill="none" stroke="#5A3A47" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M8 30 q62 -18 124 0 l-2 8 H10z" style="fill:#FFFFFF;stroke:#5A3A47;stroke-width:3"/>
+        <rect x="80" y="-8" width="11" height="50" rx="5" transform="rotate(10 85 17)" style="fill:var(--straw,#F7A8C2);stroke:#5A3A47;stroke-width:3"/>
+      </symbol>
+
+      <symbol id="leaf" viewBox="0 0 40 24"><path d="M2 12 C10 0 30 0 38 12 C30 24 10 24 2 12z" fill="#A8DDB0" stroke="#4E9460" stroke-width="2"/><path d="M4 12 H34" stroke="#4E9460" stroke-width="1.5"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ HEADER (split nav + centre logo notch) ============ -->
+  <header class="header" id="header">
+    <nav class="nav-side nav-left">
+      <a href="#story"><small>STORY</small>Our Story</a>
+      <a href="#drinks"><small>DRINKS</small>Drinks</a>
+      <a href="#drinks"><small>MENU</small>Menu</a>
+    </nav>
+    <a href="#home" class="notch" aria-label="Mistvale home">
+      <svg viewBox="0 0 230 200" aria-hidden="true"><use href="#misty"/></svg>
+      <span class="notch-name">Mistvale</span>
+      <span class="notch-sub">BUBBLE TEA</span>
+    </a>
+    <nav class="nav-side nav-right">
+      <a href="#gallery"><small>FRIENDS</small>Gallery</a>
+      <a href="#find"><small>SHOPS</small>Find Us</a>
+      <a href="#footer"><small>CONTACT</small>Contact</a>
+    </nav>
+    <button class="nav-btn" id="navBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- Side dots + socials (like the reference) -->
+  <nav class="dots" aria-label="Sections">
+    <a href="#home" class="active" aria-label="Home"></a>
+    <a href="#drinks" aria-label="Drinks"></a>
+    <a href="#story" aria-label="Our story"></a>
+    <a href="#find" aria-label="Find us"></a>
+    <a href="#gallery" aria-label="Gallery"></a>
+    <span class="scroll-label">SCROLL</span>
+  </nav>
+  <div class="socials-side">
+    <a href="#" aria-label="Facebook">f</a>
+    <a href="#" aria-label="Instagram">ig</a>
+    <a href="#" aria-label="TikTok">tt</a>
+  </div>
+
+  <main>
+
+    <!-- ============ HERO SCENE ============ -->
+    <section class="hero" id="home">
+      <div class="sky">
+        <span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span>
+        <div class="leaves" id="leaves" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-text">
+          <p class="counter"><b id="heroNum">01</b> / 03</p>
+          <h1 id="heroTitle">IT'S TIME! BOBA TIME!</h1>
+          <p class="kicker">SIP WITH MISTY</p>
+          <h2 class="spaced" id="heroSub">Sip · Chew · Smile</h2>
+          <p class="hero-desc" id="heroDesc">One sip and you can't stop. Soft pearls, fresh milk and real tea, shaken just for you.</p>
+          <a href="#drinks" class="btn">Learn More</a>
+        </div>
+
+        <div class="hero-stage">
+          <div class="stage-cup" id="heroCup" style="--tea:#FFD6E2;--foam:#FFFFFF;--straw:#A8DDB0">
+            <svg viewBox="0 0 140 260" aria-hidden="true"><use href="#tallcup"/></svg>
+          </div>
+          <svg class="stage-misty" viewBox="0 0 230 200" aria-hidden="true"><use href="#misty"/></svg>
+          <div class="sign sign-1">Sip!<small>What's up?</small></div>
+          <div class="sign sign-2">Yum!<small>So good</small></div>
+          <div class="platform"></div>
+        </div>
+      </div>
+
+      <svg class="wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 60 C180 120 360 0 540 50 S900 110 1080 50 S1320 10 1440 50 V120 H0z" fill="#FFF7F9"/>
+      </svg>
+      <svg class="line-misty lm-hero" viewBox="0 0 230 200" aria-hidden="true"><use href="#misty-line"/></svg>
+    </section>
+
+    <!-- ============ FEATURED DRINK ============ -->
+    <section class="featured" id="drinks">
+      <span class="ghost">MISTVALE</span>
+      <div class="container featured-grid">
+        <div class="feat-left reveal">
+          <p class="kicker">MISTY'S PICK</p>
+          <h2 class="spaced">Fresh Picks</h2>
+          <svg class="squiggle" viewBox="0 0 200 12" aria-hidden="true"><path d="M2 6 q10 -8 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/></svg>
+          <p>Every cup is shaken to order. Tap a drink below to see what makes it special.</p>
+          <a href="#gallery" class="btn btn-line">Learn More</a>
+        </div>
+
+        <div class="feat-center reveal">
+          <svg class="line-misty lm-left" viewBox="0 0 230 200" aria-hidden="true"><use href="#misty-line"/></svg>
+          <div class="feat-cup" id="featCup" style="--tea:#EBCDB0">
+            <svg viewBox="0 0 140 260" aria-hidden="true"><use href="#tallcup"/></svg>
+          </div>
+          <svg class="line-misty lm-right" viewBox="0 0 230 200" aria-hidden="true"><use href="#misty-line"/></svg>
+          <span class="bub bb1"></span><span class="bub bb2"></span><span class="bub bb3"></span>
+        </div>
+
+        <div class="feat-right reveal">
+          <span class="badge" id="featTag">Best seller</span>
+          <a href="#gallery" class="btn btn-small">Recommended</a>
+          <h3 id="featName">Brown Sugar Boba <small>(M / L)</small></h3>
+          <p class="en" id="featEn">Brown sugar syrup · fresh milk · warm pearls</p>
+          <p id="featDesc">Caramel-y brown sugar swirls down the cup over fresh milk and pearls cooked every 3 hours.</p>
+          <p class="feat-price" id="featPrice">Rs. 950</p>
+        </div>
+      </div>
+
+      <!-- carousel of cups -->
+      <div class="container carousel reveal">
+        <button class="arrow" id="prevDrink" aria-label="Previous drinks">←</button>
+        <div class="track-wrap">
+          <div class="track" id="drinkTrack"></div>
+        </div>
+        <button class="arrow" id="nextDrink" aria-label="Next drinks">→</button>
+      </div>
+    </section>
+
+    <!-- ============ OUR STORY ============ -->
+    <section class="story" id="story">
+      <svg class="wave-top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 0 480 80 720 40 S1200 0 1440 40 V0 H0z" fill="#FFF7F9"/></svg>
+      <span class="ghost ghost-low">LET'S SIP TOGETHER</span>
+
+      <div class="hand-badge reveal" aria-hidden="true">
+        <span>OUR<br>STORY</span>
+      </div>
+
+      <div class="container story-grid">
+        <!-- illustrated shop instead of a photo -->
+        <div class="shop reveal" aria-label="Illustration of the Mistvale shop counter" role="img">
+          <div class="shop-wall">
+            <div class="menu-board"><b>MENU</b><i></i><i></i><i></i><i></i></div>
+            <div class="neon">Mistvale ♡</div>
+            <svg class="shop-misty" viewBox="0 0 230 200"><use href="#misty"/></svg>
+          </div>
+          <div class="counter-top"></div>
+          <div class="counter-front">
+            <span class="jar j1"></span><span class="jar j2"></span><span class="jar j3"></span>
+          </div>
+          <div class="shop-sign">What's up?</div>
+        </div>
+
+        <div class="story-text reveal">
+          <p class="kicker">CAN'T STOP SIPPING</p>
+          <h2 class="spaced">About Us <svg class="mini-line" viewBox="0 0 230 200" aria-hidden="true"><use href="#misty-line"/></svg></h2>
+          <svg class="squiggle" viewBox="0 0 200 12" aria-hidden="true"><path d="M2 6 q10 -8 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/></svg>
+          <p>Life is full of choices. Some days are busy, some days are slow, and some days just need a sweet little break.</p>
+          <p>Misty floated down from the misty hills to bring you that break: real brewed tea, fresh milk and fruit, and boba cooked in small batches all day. Take a sip, slow down, and enjoy the moment.</p>
+          <div class="btn-row">
+            <a href="#find" class="btn">Visit Us</a>
+            <a href="#footer" class="btn btn-line">Join the Team</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FIND US ============ -->
+    <section class="find" id="find">
+      <span class="ghost ghost-low">HOW TO FIND US</span>
+      <div class="container find-grid">
+        <div class="find-title reveal">
+          <p class="vertical">FIND MISTY</p>
+          <h2 class="vertical-title">Our<br>Shops</h2>
+        </div>
+
+        <div class="find-cards reveal">
+          <svg class="line-misty lm-find" viewBox="0 0 230 200" aria-hidden="true"><use href="#misty-line"/></svg>
+          <div class="slider-head">
+            <button class="arrow" id="prevShop" aria-label="Previous shop">←</button>
+            <p class="counter"><b id="shopNum">01</b> / 03</p>
+            <button class="arrow" id="nextShop" aria-label="Next shop">→</button>
+          </div>
+          <div class="shop-card" id="shopCard">
+            <h3 id="shopName">Mistvale Colombo 07</h3>
+            <p><b>Area</b><span id="shopArea">Colombo</span></p>
+            <p><b>Phone</b><span id="shopPhone">[Phone number]</span></p>
+            <p><b>Address</b><span id="shopAddr">[Shop address]</span></p>
+            <p><b>Open</b><span>Daily · 10 am – 10 pm</span></p>
+          </div>
+          <a href="#" class="btn">Get Directions</a>
+        </div>
+
+        <div class="map reveal" aria-label="Stylised map showing the selected shop" role="img">
+          <svg viewBox="0 0 300 360">
+            <path class="island" d="M150 20 C175 22 196 40 210 70 C230 110 250 150 252 200 C254 250 236 300 200 330 C178 348 150 350 128 336 C96 316 74 280 64 236 C56 196 60 150 78 110 C96 70 120 22 150 20z"/>
+            <g class="roads"><path d="M110 300 C130 240 150 180 170 120"/><path d="M90 230 C140 220 190 220 240 200"/><path d="M130 70 C150 120 160 170 150 230"/></g>
+            <g class="pin" id="mapPin" transform="translate(96 268)">
+              <circle r="18" class="pulse"/>
+              <path d="M0 -26 C-12 -26 -18 -17 -18 -10 C-18 4 0 14 0 14 S18 4 18 -10 C18 -17 12 -26 0 -26z"/>
+              <circle cy="-10" r="6" fill="#fff"/>
+            </g>
+          </svg>
+          <span class="map-label" id="mapLabel">Colombo</span>
+          <small class="map-note">Map is illustrative</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY MOSAIC ============ -->
+    <section class="gallery" id="gallery">
+      <div class="container mosaic">
+        <div class="tile t-a reveal" style="--bg:#FFEAF0"><svg viewBox="0 0 140 260"><use href="#tallcup" style="--tea:#FFD6E2;--pearl:#FFFFFF"/></svg></div>
+        <div class="tile t-title reveal">
+          <p class="kicker">MISTY'S FRIENDS</p>
+          <h2 class="spaced">Friends' Picks</h2>
+          <p>No bad day a cup of boba can't fix. And if it can't, have two!</p>
+          <svg class="line-misty lm-gal" viewBox="0 0 230 200" aria-hidden="true"><use href="#misty-line"/></svg>
+        </div>
+        <div class="tile t-b reveal" style="--bg:#EAF7EC"><svg viewBox="0 0 140 260"><use href="#tallcup" style="--tea:#BFE6C4"/></svg></div>
+        <div class="tile t-c reveal" style="--bg:#FFF0DC"><svg viewBox="0 0 140 260"><use href="#tallcup" style="--tea:#FFE9A8;--pearl:#F5A25D;--straw:#A8DDB0"/></svg></div>
+        <div class="tile t-big reveal" style="--bg:#FFD6E2">
+          <div class="group">
+            <svg viewBox="0 0 140 260"><use href="#tallcup" style="--tea:#E3D6F5"/></svg>
+            <svg viewBox="0 0 140 260"><use href="#tallcup" style="--tea:#BFE6C4;--straw:#F7A8C2"/></svg>
+            <svg viewBox="0 0 140 260"><use href="#tallcup" style="--tea:#EBCDB0"/></svg>
+          </div>
+          <span class="tile-cap">Best friends combo</span>
+        </div>
+        <div class="tile t-d reveal" style="--bg:#BFE6C4"><svg class="tile-misty" viewBox="0 0 230 200"><use href="#misty"/></svg></div>
+        <div class="tile t-e reveal" style="--bg:#FFEAF0"><svg viewBox="0 0 140 260"><use href="#tallcup" style="--tea:#F5E6D3;--straw:#A8DDB0"/></svg></div>
+        <div class="tile t-f reveal" style="--bg:#EAF7EC"><svg viewBox="0 0 140 260"><use href="#tallcup" style="--tea:#FFD6E2;--straw:#A8DDB0"/></svg></div>
+        <div class="tile t-g reveal" style="--bg:#FFF7F9"><span class="tile-text">Tag us<br><b>@mistvale</b></span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <svg class="footer-misty fm-left" viewBox="0 0 230 200" aria-hidden="true"><use href="#misty"/></svg>
+    <svg class="footer-misty fm-right" viewBox="0 0 230 200" aria-hidden="true"><use href="#misty-line"/></svg>
+    <svg class="wave-footer" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q30 0 60 30 T120 30 T180 30 T240 30 T300 30 T360 30 T420 30 T480 30 T540 30 T600 30 T660 30 T720 30 T780 30 T840 30 T900 30 T960 30 T1020 30 T1080 30 T1140 30 T1200 30 T1260 30 T1320 30 T1380 30 T1440 30 V60 H0z"/></svg>
+    <div class="footer-body">
+      <div class="container footer-grid">
+        <div class="f-logo">
+          <span class="f-name">Mistvale</span>
+          <span class="f-sub">BUBBLE TEA</span>
+        </div>
+        <div class="f-info">
+          <p><b>Email</b>[your-email@gmail.com]</p>
+          <p><b>Phone</b>[Your phone number]</p>
+          <p><b>Address</b>[Your shop address]</p>
+        </div>
+        <nav class="f-links">
+          <a href="#story">Our Story</a><a href="#drinks">Drinks</a><a href="#drinks">Menu</a>
+          <a href="#find">Find Us</a><a href="#gallery">Gallery</a><a href="#footer">Contact</a>
+        </nav>
+      </div>
+      <div class="container f-bottom">
+        <span>© 2026 Mistvale Bubble Tea · Concept website</span>
+        <span>Design &amp; build by Clover Studio</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
